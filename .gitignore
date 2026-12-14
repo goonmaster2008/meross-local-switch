@@ -1,0 +1,6 @@
+# Your Meross account key - never commit this
+config.json
+
+# Built output
+MerossPlug.exe
+build/
